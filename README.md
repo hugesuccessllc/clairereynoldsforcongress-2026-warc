@@ -119,7 +119,7 @@ To navigate to other pages, click the **URLs** tab (the puzzle-piece icon). It l
 
 ## Known issues
 
-- **Sitemap-only capture.** Pages not listed in the sitemap are not captured. Check the live site's nav and footer for links not in `sitemap-urls.txt` before archiving.
+- **Sitemap-only capture.** Pages not listed in the sitemap are not captured. While this shouldn't be a problem, if you have somehow snuck pages in that aren't reflected in the sitemap, you won't catch them.
 - **Failed images stay remote.** If `image-work/failed-urls.txt` is non-empty, those images will not display in the local HTML copy. The WARC also lacks them, since imgix is not in `--domains`.
 - **Never re-run over a good archive.** `localize-images.rb` expects freshly captured pages. Running it a second time against already-rewritten HTML will produce wrong results. Always delete old output first (step 1 above).
 - **CDX covers only the pages WARC.** The `.cdx` index built by wget covers `clairereynoldsforcongress-2026-pages.warc.gz` only, not the combined WARC.
