@@ -137,3 +137,15 @@ To navigate to other pages, click the **URLs** tab (the puzzle-piece icon). It l
 | `add-pages-index.rb` | (unused) Attempted to add a ReplayWeb pages index to the WARC |
 | `make-wacz.rb` | (unused) Attempted to build a WACZ; kept for reference |
 | `Gemfile` / `Gemfile.lock` | Ruby dependencies (nokogiri, reverse_markdown) |
+
+
+## License
+
+This repository uses two licenses depending on what you are reusing:
+
+| What | License |
+|---|---|
+| Scripts and tooling (`*.rb`, `*.sh`, `Gemfile`) | [BSD 2-Clause](LICENSE) |
+| Campaign text, photographs, and other media (`www/`, `markdown/`, WARC) | [CC BY-SA 4.0](LICENSE-CC-BY-SA) |
+
+Some images in the archive were sourced from third-party providers (Pixabay and similar royalty-free services) and carry their own licenses. The CC BY-SA 4.0 grant does not override those. See [LICENSE-CC-BY-SA](LICENSE-CC-BY-SA) for the full notice.
